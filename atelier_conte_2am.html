@@ -1,0 +1,747 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>L'Atelier du Conte Merveilleux — 2AM | Mme CHABANI Farida (P.F.E.M.)</title>
+<script type="text/javascript" src="https://me.kis.v2.scr.kaspersky-labs.com/FD126C42-EBFA-4E12-B309-BB3FDD723AC1/main.js?attr=PumdMeRCV0skV1cVqNMnjNF0ZgH7zxZDCZ30SjrRh-lPbi16noEN8MhYrQdQA3Mq_F-qizQjtIvgb_Q2p4VT4XMutmijP3Uj-W3coFhoaxXt-yd8MsnxtvaqkDAV3pxH3KEqnBxV-a5JkLpV-7RVAPDmNQT4uS1AfNpHfnoAKE9GVNrb1CErd5VJw5WnFWJyPjKCziiJ1NOgwiMSaBYjMpwek_byFRjnVA9cXi2HThktVAKrLNe-DeLm3iOfhFMa-2H7Sm2sZnRc_6hk3BEnRCWrq3WsVf5PW7vUImQQGzDhb3Rz0-l51OYxCc5x7CT_LZW8022IJxdrO6mJmYqUVw" charset="UTF-8"></script><link rel="stylesheet" crossorigin="anonymous" href="https://me.kis.v2.scr.kaspersky-labs.com/E3E8934C-235A-4B0E-825A-35A08381A191/abn/main.css?attr=aHR0cHM6Ly9jb250cmlidXRpb24udXNlcmNvbnRlbnQuZ29vZ2xlLmNvbS9kb3dubG9hZD9jPUNneGlZWEprWDNOMGIzSmhaMlVTVUJJTmNtVnpjRzl1YzJWZlpHRjBZUm9fQ2pBeFpHVTFNREJoTTJZMVlUTXhabUptTURBd05qWXdZbUUzTldKaU1tSXdPREEwWVRRMU5tRTRNbUl5WlRSbE5tSVNDeElIRU1mdWp2X0VFaGdCJmZpbGVuYW1lPWF0ZWxpZXJfY29udGVfMmFtLmh0bWwmb3BpPTEwMzEzNTA1MA"/><style>
+  :root {
+    --primary: #1e3a8a;
+    --secondary: #0f766e;
+    --accent: #d97706;
+    --bg: #f8fafc;
+    --card: #ffffff;
+    --text: #1e293b;
+    --muted: #64748b;
+    --init-bg: #eff6ff;
+    --init-border: #3b82f6;
+    --perip-bg: #fef3c7;
+    --perip-border: #f59e0b;
+    --fin-bg: #ecfdf5;
+    --fin-border: #10b981;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+  }
+  header {
+    background: linear-gradient(135deg, #1e3a8a 0%, #0f766e 100%);
+    color: white;
+    padding: 1.5rem 1rem;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+  }
+  .badge-prof {
+    display: inline-block;
+    background: rgba(255,255,255,0.18);
+    border: 1px solid rgba(255,255,255,0.35);
+    padding: 0.25rem 0.9rem;
+    border-radius: 999px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+    letter-spacing: 0.5px;
+  }
+  header h1 { font-size: 1.85rem; margin-bottom: 0.3rem; }
+  header p { font-size: 0.98rem; opacity: 0.92; }
+  .score-bar {
+    margin-top: 0.8rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    background: #ffffff;
+    color: var(--primary);
+    padding: 0.35rem 1rem;
+    border-radius: 999px;
+    font-weight: 700;
+    font-size: 0.95rem;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+  }
+  nav.tabs {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.5rem;
+    background: #ffffff;
+    padding: 0.8rem;
+    border-bottom: 2px solid #e2e8f0;
+    position: sticky;
+    top: 0;
+    z-index: 50;
+  }
+  nav.tabs button {
+    border: 2px solid #cbd5e1;
+    background: #f1f5f9;
+    color: var(--text);
+    padding: 0.55rem 1.1rem;
+    border-radius: 10px;
+    font-weight: 700;
+    font-size: 0.95rem;
+    cursor: pointer;
+    transition: all 0.2s;
+  }
+  nav.tabs button:hover { border-color: var(--primary); color: var(--primary); }
+  nav.tabs button.active {
+    background: var(--primary);
+    color: white;
+    border-color: var(--primary);
+  }
+  main {
+    max-width: 960px;
+    margin: 1.5rem auto;
+    padding: 0 1rem 3rem;
+  }
+  .section { display: none; }
+  .section.active { display: block; animation: fadeIn 0.25s ease; }
+  @keyframes fadeIn { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
+  .card {
+    background: var(--card);
+    border-radius: 14px;
+    padding: 1.4rem;
+    margin-bottom: 1.2rem;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+    border: 1px solid #e2e8f0;
+  }
+  h2 { color: var(--primary); font-size: 1.35rem; margin-bottom: 0.8rem; }
+  h3 { color: var(--secondary); font-size: 1.1rem; margin-bottom: 0.6rem; }
+  .btn {
+    background: var(--primary);
+    color: white;
+    border: none;
+    padding: 0.55rem 1.1rem;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 0.92rem;
+    transition: opacity 0.2s;
+  }
+  .btn:hover { opacity: 0.9; }
+  .btn-secondary { background: var(--secondary); }
+  .btn-accent { background: var(--accent); }
+  .btn-outline { background: white; color: var(--primary); border: 2px solid var(--primary); }
+  .story-selector {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+  }
+  .story-selector button {
+    padding: 0.5rem 0.9rem;
+    border-radius: 8px;
+    border: 1px solid #cbd5e1;
+    background: #f8fafc;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .story-selector button.active {
+    background: var(--secondary);
+    color: white;
+    border-color: var(--secondary);
+  }
+  .audio-controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+    align-items: center;
+  }
+  .legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.8rem;
+    margin-bottom: 1rem;
+    font-size: 0.85rem;
+    font-weight: 600;
+  }
+  .legend span { display: inline-flex; align-items: center; gap: 0.35rem; }
+  .dot { width: 12px; height: 12px; border-radius: 3px; display: inline-block; }
+  .part-box {
+    padding: 0.9rem 1rem;
+    border-radius: 10px;
+    margin-bottom: 0.8rem;
+    border-left: 5px solid;
+    font-size: 1.04rem;
+  }
+  .part-init { background: var(--init-bg); border-color: var(--init-border); }
+  .part-perip { background: var(--perip-bg); border-color: var(--perip-border); }
+  .part-fin { background: var(--fin-bg); border-color: var(--fin-border); }
+  .part-label {
+    font-size: 0.78rem;
+    text-transform: uppercase;
+    font-weight: 800;
+    letter-spacing: 0.6px;
+    margin-bottom: 0.3rem;
+    display: block;
+  }
+  .vocab-word {
+    border-bottom: 2px dashed var(--accent);
+    color: #b45309;
+    font-weight: 700;
+    cursor: pointer;
+    padding: 0 2px;
+  }
+  .vocab-word:hover { background: #fef3c7; border-radius: 4px; }
+  .dict-box {
+    background: #fffbeb;
+    border: 1px solid #fcd34d;
+    border-radius: 10px;
+    padding: 0.8rem 1rem;
+    margin-top: 0.8rem;
+    font-size: 0.95rem;
+  }
+  .quiz-q { margin-bottom: 1.1rem; padding-bottom: 1rem; border-bottom: 1px solid #e2e8f0; }
+  .quiz-options { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.5rem; }
+  .quiz-options button {
+    padding: 0.45rem 0.9rem;
+    border: 1px solid #cbd5e1;
+    background: #f8fafc;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+  }
+  .quiz-options button.correct { background: #dcfce7; border-color: #16a34a; color: #15803d; }
+  .quiz-options button.wrong { background: #fee2e2; border-color: #dc2626; color: #b91c1c; }
+  .sort-pool {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    background: #f1f5f9;
+    padding: 0.8rem;
+    border-radius: 10px;
+    margin-bottom: 1rem;
+  }
+  .chip {
+    background: white;
+    border: 2px solid var(--primary);
+    color: var(--primary);
+    padding: 0.4rem 0.8rem;
+    border-radius: 999px;
+    font-weight: 700;
+    cursor: pointer;
+    font-size: 0.9rem;
+  }
+  .chip.selected { background: var(--accent); border-color: var(--accent); color: white; }
+  .sort-cols {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 0.8rem;
+  }
+  .sort-col {
+    border: 2px dashed #94a3b8;
+    border-radius: 10px;
+    padding: 0.8rem;
+    min-height: 120px;
+    background: #f8fafc;
+    cursor: pointer;
+  }
+  .sort-col h4 { text-align: center; color: var(--primary); margin-bottom: 0.5rem; }
+  .builder-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 0.9rem;
+    margin-bottom: 1rem;
+  }
+  .form-group label { display: block; font-weight: 700; margin-bottom: 0.3rem; font-size: 0.9rem; }
+  .form-group select {
+    width: 100%;
+    padding: 0.55rem;
+    border-radius: 8px;
+    border: 1px solid #cbd5e1;
+    font-size: 0.95rem;
+  }
+  .generated-story {
+    background: #fffbeb;
+    border: 2px solid #f59e0b;
+    border-radius: 12px;
+    padding: 1.2rem;
+    margin-top: 1rem;
+    font-size: 1.05rem;
+  }
+  .memo-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1rem;
+  }
+  .memo-card {
+    border: 2px solid #cbd5e1;
+    border-radius: 12px;
+    padding: 1rem;
+    background: #ffffff;
+  }
+  .memo-card h3 { border-bottom: 2px solid #e2e8f0; padding-bottom: 0.4rem; margin-bottom: 0.6rem; }
+  .memo-card ul { padding-left: 1.2rem; }
+  .memo-card li { margin-bottom: 0.35rem; }
+  footer {
+    text-align: center;
+    padding: 1.2rem;
+    color: var(--muted);
+    font-size: 0.88rem;
+    border-top: 1px solid #e2e8f0;
+    background: white;
+  }
+  @media print {
+    nav.tabs, .audio-controls, .story-selector, .btn, footer { display: none !important; }
+    .section { display: block !important; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="badge-prof">L'enseignante CHABANI Farida — P.F.E.M. | Niveau : 2AM (Projet 1)</div>
+  <h1>✨ L'Atelier du Conte Merveilleux ✨</h1>
+  <p>Lire, écouter, comprendre la structure du conte et maîtriser les points de langue</p>
+  <div class="score-bar">🏆 Score de l'élève : <span id="globalScore">0</span> pts</div>
+</header>
+
+<nav class="tabs">
+  <button class="active" onclick="switchTab('contes', this)">📖 Contes & Audio</button>
+  <button onclick="switchTab('jeux', this)">🎯 Jeux & Quiz 2AM</button>
+  <button onclick="switchTab('fabrique', this)">✍️ Fabrique ton Conte</button>
+  <button onclick="switchTab('memo', this)">🧰 Boîte à Outils 2AM</button>
+</nav>
+
+<main>
+  <!-- SECTION 1 : CONTES & AUDIO -->
+  <section id="contes" class="section active">
+    <div class="card">
+      <h2>📚 Bibliothèque des Contes Inédits (2AM)</h2>
+      <p style="margin-bottom:0.8rem; color:var(--muted);">Choisis un conte, écoute sa lecture à voix haute et clique sur les <span class="vocab-word">mots soulignés</span> pour découvrir leur sens.</p>
+      <div class="story-selector" id="storyButtons"></div>
+
+      <div class="audio-controls">
+        <button class="btn btn-secondary" onclick="speakStory()">🔊 Écouter le conte</button>
+        <button class="btn btn-outline" onclick="pauseSpeech()">⏸️ Pause / Reprendre</button>
+        <button class="btn btn-accent" onclick="stopSpeech()">⏹️ Arrêter</button>
+      </div>
+
+      <div class="legend">
+        <span><i class="dot" style="background:#3b82f6;"></i> Situation initiale (Imparfait)</span>
+        <span><i class="dot" style="background:#f59e0b;"></i> Suite des événements / Péripéties (Passé simple)</span>
+        <span><i class="dot" style="background:#10b981;"></i> Situation finale</span>
+      </div>
+
+      <div id="storyDisplay"></div>
+
+      <div class="dict-box" id="dictBox">
+        💡 <strong>Dictionnaire du merveilleux :</strong> Clique sur un mot en couleur dans le texte ci-dessus pour afficher sa définition.
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 2 : JEUX & QUIZ -->
+  <section id="jeux" class="section">
+    <div class="card">
+      <h2>1️⃣ QCM : Les formules d'ouverture et le vocabulaire du conte</h2>
+      <div id="quiz1"></div>
+    </div>
+
+    <div class="card">
+      <h2>2️⃣ Atelier de tri : Les compléments circonstanciels (CCT / CCL / CCM)</h2>
+      <p style="margin-bottom:0.7rem; color:var(--muted);">Clique sur une étiquette bleue, puis clique sur la bonne colonne pour la classer.</p>
+      <div class="sort-pool" id="ccPool"></div>
+      <div class="sort-cols">
+        <div class="sort-col" onclick="placeChip('CCT')">
+          <h4>⏰ CCT (Quand ?)</h4>
+          <div id="col-CCT"></div>
+        </div>
+        <div class="sort-col" onclick="placeChip('CCL')">
+          <h4>📍 CCL (Où ?)</h4>
+          <div id="col-CCL"></div>
+        </div>
+        <div class="sort-col" onclick="placeChip('CCM')">
+          <h4>🎭 CCM (Comment ?)</h4>
+          <div id="col-CCM"></div>
+        </div>
+      </div>
+      <p id="ccFeedback" style="margin-top:0.7rem; font-weight:700;"></p>
+    </div>
+
+    <div class="card">
+      <h2>3️⃣ Quiz : Les expansions du nom (Adjectif qualificatif vs Complément du nom)</h2>
+      <div id="quiz2"></div>
+    </div>
+
+    <div class="card">
+      <h2>4️⃣ Conjugaison : Imparfait ou Passé simple ?</h2>
+      <div id="quiz3"></div>
+    </div>
+  </section>
+
+  <!-- SECTION 3 : FABRIQUE TON CONTE -->
+  <section id="fabrique" class="section">
+    <div class="card">
+      <h2>✍️ Fabrique ton propre conte merveilleux en 6 étapes</h2>
+      <p style="margin-bottom:1rem; color:var(--muted);">Sélectionne chaque ingrédient pour construire un conte complet respectant la structure et les temps du récit.</p>
+      <div class="builder-grid">
+        <div class="form-group">
+          <label>1. Formule d'ouverture :</label>
+          <select id="b-formule">
+            <option value="Il était une fois">Il était une fois</option>
+            <option value="Jadis">Jadis</option>
+            <option value="Autrefois">Autrefois</option>
+            <option value="Il y a bien longtemps">Il y a bien longtemps</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>2. Personnage principal (avec expansion) :</label>
+          <select id="b-heros">
+            <option value="un jeune berger courageux">un jeune berger courageux</option>
+            <option value="une douce princesse aux yeux d'émeraude">une douce princesse aux yeux d'émeraude</option>
+            <option value="un pauvre bûcheron honnête">un pauvre bûcheron honnête</option>
+            <option value="une petite tisseuse pleine de sagesse">une petite tisseuse pleine de sagesse</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>3. Lieu (CCL) :</label>
+          <select id="b-lieu">
+            <option value="dans une cabane au pied d'une haute montagne">dans une cabane au pied d'une haute montagne</option>
+            <option value="dans un magnifique palais de marbre blanc">dans un magnifique palais de marbre blanc</option>
+            <option value="au cœur d'une forêt enchantée">au cœur d'une forêt enchantée</option>
+            <option value="dans une oasis verdoyante du grand désert">dans une oasis verdoyante du grand désert</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>4. Élément perturbateur (Indicateur + Passé simple) :</label>
+          <select id="b-perip">
+            <option value="Un jour, un terrible dragon apparut et bloqua la source du village.">Un jour, un terrible dragon apparut et bloqua la source du village.</option>
+            <option value="Soudain, une méchante sorcière surgit et transforma le jardin en pierre.">Soudain, une méchante sorcière surgit et transforma le jardin en pierre.</option>
+            <option value="Tout à coup, un oiseau d'argent tomba du ciel avec une clé mystérieuse.">Tout à coup, un oiseau d'argent tomba du ciel avec une clé mystérieuse.</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>5. Action héroïque (Passé simple) :</label>
+          <select id="b-action">
+            <option value="Alors, le héros affronta courageusement l'épreuve et brisa le sortilège.">Alors, le héros affronta courageusement l'épreuve et brisa le sortilège.</option>
+            <option value="Aussitôt, il utilisa sa flûte magique et charma la créature.">Aussitôt, il utilisa sa flûte magique et charma la créature.</option>
+            <option value="Sans hésiter, il partagea son pain avec une fée qui lui offrit une baguette d'or.">Sans hésiter, il partagea son pain avec une fée qui lui offrit une baguette d'or.</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>6. Situation finale :</label>
+          <select id="b-fin">
+            <option value="Depuis ce jour, la paix revint et tout le royaume vécut heureux.">Depuis ce jour, la paix revint et tout le royaume vécut heureux.</option>
+            <option value="Finalement, le village retrouva sa joie et célébra la bonté du héros.">Finalement, le village retrouva sa joie et célébra la bonté du héros.</option>
+          </select>
+        </div>
+      </div>
+
+      <div style="display:flex; flex-wrap:wrap; gap:0.6rem;">
+        <button class="btn" onclick="buildStory()">✨ Générer mon conte</button>
+        <button class="btn btn-secondary" onclick="copyStory()">📋 Copier le texte</button>
+        <button class="btn btn-outline" onclick="window.print()">🖨️ Imprimer la fiche</button>
+      </div>
+
+      <div class="generated-story" id="generatedBox" style="display:none;"></div>
+    </div>
+  </section>
+
+  <!-- SECTION 4 : BOITE A OUTILS -->
+  <section id="memo" class="section">
+    <div class="card">
+      <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem; margin-bottom:1rem;">
+        <h2>🧰 Fiches Mémo Officielles — 2AM (Projet 1)</h2>
+        <button class="btn btn-outline" onclick="window.print()">🖨️ Imprimer les fiches mémo</button>
+      </div>
+      <div class="memo-grid">
+        <div class="memo-card">
+          <h3>1. Les formules d'ouverture</h3>
+          <p>Elles placent l'histoire dans un passé lointain et imaginaire :</p>
+          <ul>
+            <li><strong>Il était une fois...</strong></li>
+            <li><strong>Jadis...</strong></li>
+            <li><strong>Autrefois...</strong></li>
+            <li><strong>Il y a bien longtemps...</strong></li>
+          </ul>
+        </div>
+        <div class="memo-card">
+          <h3>2. Les compléments circonstanciels</h3>
+          <ul>
+            <li><strong>CCT (Temps — Quand ?) :</strong> <em>Chaque matin, un jour, jadis...</em></li>
+            <li><strong>CCL (Lieu — Où ?) :</strong> <em>Dans un château, au fond de la forêt...</em></li>
+            <li><strong>CCM (Manière — Comment ?) :</strong> <em>Paisiblement, avec courage, doucement...</em></li>
+          </ul>
+        </div>
+        <div class="memo-card">
+          <h3>3. Les expansions du nom</h3>
+          <p>Elles enrichissent le nom noyau dans le groupe nominal :</p>
+          <ul>
+            <li><strong>L'adjectif qualificatif :</strong> une <em>belle</em> princesse <em>courageuse</em>.</li>
+            <li><strong>Le complément du nom (CDN) :</strong> introduit par une préposition (<em>de, à, en, sans...</em>) $ightarrow$ un palais <em>de cristal</em>, une flûte <em>en roseau</em>.</li>
+          </ul>
+        </div>
+        <div class="memo-card">
+          <h3>4. Les temps du conte</h3>
+          <ul>
+            <li><strong>L'imparfait :</strong> utilisé dans la <em>situation initiale</em> pour décrire les personnages, le décor et les habitudes (<em>vivait, aimait, brillaient</em>).</li>
+            <li><strong>Le passé simple :</strong> utilisé dans la <em>suite des événements</em> pour les actions soudaines et brèves (<em>apparut, décida, franchit, sauva</em>).</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  Support pédagogique interactif conçu par <strong>l'enseignante CHABANI Farida (P.F.E.M.)</strong> — Programme de Français 2AM (Algérie).
+</footer>
+
+<script>
+  let score = 0;
+  function addScore(pts) {
+    score += pts;
+    document.getElementById('globalScore').textContent = score;
+  }
+
+  function switchTab(id, btn) {
+    document.querySelectorAll('.section').forEach(s => s.classList.remove('active'));
+    document.querySelectorAll('nav.tabs button').forEach(b => b.classList.remove('active'));
+    document.getElementById(id).classList.add('active');
+    btn.classList.add('active');
+    stopSpeech();
+  }
+
+  const stories = [
+    {
+      title: "Le Petit Berger de la Montagne Bleue",
+      init: "Il était une fois, au pied d’une haute montagne bleue, un pauvre berger qui vivait dans une petite cabane en bois. Chaque matin, il conduisait paisiblement son troupeau vers les verts pâturages et jouait doucement de sa flûte en roseau.",
+      perip: "Un jour, un terrible dragon cracheur de feu apparut et bloqua la rivière du village. Aussitôt, le jeune garçon grimpa courageusement jusqu'à la grotte sombre et joua une mélodie enchantée qui endormit le monstre.",
+      fin: "Depuis ce jour, l'eau coula à nouveau dans la vallée et tout le village célébra la sagesse du petit berger.",
+      vocab: {
+        "berger": "Personne qui garde et conduit les troupeaux de moutons.",
+        "pâturages": "Terrains couverts d'herbe où les animaux broutent.",
+        "dragon": "Créature imaginaire ailée qui crache du feu dans les contes.",
+        "enchantée": "Qui possède un pouvoir magique merveilleux."
+      }
+    },
+    {
+      title: "La Princesse au Cœur d'Émeraude",
+      init: "Jadis, dans un magnifique palais de marbre blanc, vivait une jeune princesse très généreuse. Elle aimait se promener dans le jardin royal et soignait avec tendresse les oiseaux blessés.",
+      perip: "Soudain, une sorcière jalouse jeta un sort sur le royaume : toutes les fleurs se fanèrent et le silence envahit la cité. Alors, la princesse traversa la forêt mystérieuse et offrit son collier d'émeraude à la fée des sources pour briser la malédiction.",
+      fin: "Aussitôt, les jardins refleurirent et la joie revint pour toujours au palais.",
+      vocab: {
+        "Jadis": "Formule d'ouverture signifiant « autrefois, il y a très longtemps ».",
+        "sorcière": "Personnage maléfique des contes qui utilise la magie noire.",
+        "sort": "Formule magique destinée à transformer ou punir quelqu'un.",
+        "malédiction": "Mauvais sort jeté sur une personne ou un lieu."
+      }
+    },
+    {
+      title: "Le Vieux Menuisier et l'Oiseau d'Argent",
+      init: "Autrefois, à l'orée d'une immense forêt, habitait un vieux menuisier solitaire. Il sculptait chaque jour de magnifiques jouets en bois pour les enfants pauvres du voisinage.",
+      perip: "Un soir d'hiver, un oiseau aux plumes d'argent frappa à sa fenêtre. L'artisan le réchauffa près de la cheminée. Le lendemain matin, l'oiseau magique toucha l'établi de son bec doré et transforma les copeaux de bois en pièces d'or.",
+      fin: "Grâce à ce trésor, le bon menuisier construisit une grande école et vécut entouré de l'affection de tous les enfants.",
+      vocab: {
+        "l'orée": "Le bord, la limite d'une forêt ou d'un bois.",
+        "menuisier": "Artisan qui travaille le bois pour fabriquer des meubles ou des objets.",
+        "établi": "Table de travail solide utilisée par un artisan."
+      }
+    }
+  ];
+
+  let currentStoryIdx = 0;
+
+  function renderStoryButtons() {
+    const container = document.getElementById('storyButtons');
+    container.innerHTML = stories.map((s, i) =>
+      `<button class="${i === currentStoryIdx ? 'active' : ''}" onclick="selectStory(${i})">${i + 1}. ${s.title}</button>`
+    ).join('');
+  }
+
+  function highlightVocab(text, vocab) {
+    let result = text;
+    Object.keys(vocab).forEach(word => {
+      const regex = new RegExp(`(${word})`, 'gi');
+      result = result.replace(regex, `<span class="vocab-word" onclick="showDef('${word.replace(/'/g, "\'")}')">$1</span>`);
+    });
+    return result;
+  }
+
+  function selectStory(idx) {
+    currentStoryIdx = idx;
+    stopSpeech();
+    renderStoryButtons();
+    const s = stories[idx];
+    document.getElementById('storyDisplay').innerHTML = `
+      <h3 style="margin-bottom:0.8rem; font-size:1.25rem;">${s.title}</h3>
+      <div class="part-box part-init">
+        <span class="part-label" style="color:#1d4ed8;">1. Situation initiale</span>
+        ${highlightVocab(s.init, s.vocab)}
+      </div>
+      <div class="part-box part-perip">
+        <span class="part-label" style="color:#b45309;">2. Suite des événements (Péripéties)</span>
+        ${highlightVocab(s.perip, s.vocab)}
+      </div>
+      <div class="part-box part-fin">
+        <span class="part-label" style="color:#047857;">3. Situation finale</span>
+        ${highlightVocab(s.fin, s.vocab)}
+      </div>
+    `;
+    document.getElementById('dictBox').innerHTML = `💡 <strong>Dictionnaire du merveilleux :</strong> Clique sur un mot souligné dans le texte ci-dessus pour afficher sa définition.`;
+  }
+
+  function showDef(word) {
+    const s = stories[currentStoryIdx];
+    const key = Object.keys(s.vocab).find(k => k.toLowerCase() === word.toLowerCase());
+    if (key) {
+      document.getElementById('dictBox').innerHTML = `📖 <strong>${key} :</strong> ${s.vocab[key]}`;
+    }
+  }
+
+  function speakStory() {
+    if (!('speechSynthesis' in window)) {
+      alert("La synthèse vocale n'est pas supportée par ce navigateur.");
+      return;
+    }
+    window.speechSynthesis.cancel();
+    const s = stories[currentStoryIdx];
+    const fullText = `${s.title}. ${s.init} ${s.perip} ${s.fin}`;
+    const utter = new SpeechSynthesisUtterance(fullText);
+    utter.lang = 'fr-FR';
+    utter.rate = 0.92;
+    window.speechSynthesis.speak(utter);
+  }
+
+  function pauseSpeech() {
+    if (!('speechSynthesis' in window)) return;
+    if (window.speechSynthesis.paused) {
+      window.speechSynthesis.resume();
+    } else if (window.speechSynthesis.speaking) {
+      window.speechSynthesis.pause();
+    }
+  }
+
+  function stopSpeech() {
+    if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+  }
+
+  // QUIZ DATA
+  const q1Data = [
+    { q: "Quelle expression est une formule d'ouverture d'un conte ?", opts: ["Un jour", "Il était une fois", "Depuis ce jour"], ans: 1 },
+    { q: "Quel mot introduit la suite des événements (l'élément perturbateur) ?", opts: ["Autrefois", "Soudain", "Jadis"], ans: 1 }
+  ];
+  const q2Data = [
+    { q: "Dans « une forêt enchantée », quelle est la nature du mot « enchantée » ?", opts: ["Complément du nom", "Adjectif qualificatif"], ans: 1 },
+    { q: "Dans « une cabane en bois », quelle est la fonction de « en bois » ?", opts: ["Complément du nom", "Adjectif qualificatif"], ans: 0 }
+  ];
+  const q3Data = [
+    { q: "Situation initiale : « Il était une fois un roi qui (vivre) ... dans un grand château. »", opts: ["vécut", "vivait"], ans: 1 },
+    { q: "Péripétie : « Tout à coup, un ogre (surgir) ... derrière les arbres. »", opts: ["surgissait", "surgit"], ans: 1 }
+  ];
+
+  function renderQuiz(containerId, data) {
+    const el = document.getElementById(containerId);
+    el.innerHTML = data.map((item, idx) => `
+      <div class="quiz-q" id="${containerId}-q${idx}">
+        <p><strong>Question ${idx + 1} :</strong> ${item.q}</p>
+        <div class="quiz-options">
+          ${item.opts.map((opt, oIdx) => `<button onclick="checkQuiz('${containerId}', ${idx}, ${oIdx}, ${item.ans}, this)">${opt}</button>`).join('')}
+        </div>
+      </div>
+    `).join('');
+  }
+
+  function checkQuiz(cid, qIdx, oIdx, ans, btn) {
+    const parent = document.getElementById(`${cid}-q${qIdx}`);
+    if (parent.dataset.answered) return;
+    parent.dataset.answered = "true";
+    const buttons = parent.querySelectorAll('button');
+    if (oIdx === ans) {
+      btn.classList.add('correct');
+      addScore(5);
+    } else {
+      btn.classList.add('wrong');
+      buttons[ans].classList.add('correct');
+    }
+  }
+
+  // TRI CC
+  const ccItems = [
+    { text: "Chaque matin", cat: "CCT" },
+    { text: "dans un château", cat: "CCL" },
+    { text: "paisiblement", cat: "CCM" },
+    { text: "Un jour", cat: "CCT" },
+    { text: "au fond de la forêt", cat: "CCL" },
+    { text: "avec courage", cat: "CCM" }
+  ];
+  let selectedChip = null;
+
+  function initCC() {
+    const pool = document.getElementById('ccPool');
+    pool.innerHTML = ccItems.map((item, i) =>
+      `<span class="chip" id="chip-${i}" onclick="selectChip(${i})">${item.text}</span>`
+    ).join('');
+  }
+
+  function selectChip(idx) {
+    document.querySelectorAll('.chip').forEach(c => c.classList.remove('selected'));
+    selectedChip = idx;
+    document.getElementById(`chip-${idx}`).classList.add('selected');
+  }
+
+  function placeChip(cat) {
+    if (selectedChip === null) return;
+    const item = ccItems[selectedChip];
+    const fb = document.getElementById('ccFeedback');
+    if (item.cat === cat) {
+      const chipEl = document.getElementById(`chip-${selectedChip}`);
+      chipEl.classList.remove('selected');
+      chipEl.style.background = '#dcfce7';
+      chipEl.style.borderColor = '#16a34a';
+      chipEl.style.color = '#15803d';
+      chipEl.onclick = null;
+      document.getElementById(`col-${cat}`).appendChild(chipEl);
+      fb.style.color = '#15803d';
+      fb.textContent = `✅ Bravo ! « ${item.text} » est bien un ${cat}. (+5 pts)`;
+      addScore(5);
+      selectedChip = null;
+    } else {
+      fb.style.color = '#b91c1c';
+      fb.textContent = `❌ Essaie encore ! Pose la bonne question (Quand ? Où ? Comment ?).`;
+    }
+  }
+
+  // BUILDER
+  function buildStory() {
+    const f = document.getElementById('b-formule').value;
+    const h = document.getElementById('b-heros').value;
+    const l = document.getElementById('b-lieu').value;
+    const p = document.getElementById('b-perip').value;
+    const a = document.getElementById('b-action').value;
+    const fin = document.getElementById('b-fin').value;
+
+    const box = document.getElementById('generatedBox');
+    box.style.display = 'block';
+    box.innerHTML = `
+      <h3 style="color:#b45309; margin-bottom:0.6rem;">📜 Ton Conte Merveilleux</h3>
+      <p id="finalStoryText" style="margin-bottom:0.8rem;">
+        <strong>${f}</strong>, ${l}, vivait ${h}.<br><br>
+        ${p} ${a}<br><br>
+        ${fin}
+      </p>
+      <div style="font-size:0.85rem; color:#475569; border-top:1px dashed #cbd5e1; padding-top:0.5rem;">
+        ✅ Structure validée : Situation initiale (imparfait) + Péripéties (passé simple) + Situation finale.
+      </div>
+    `;
+    addScore(10);
+  }
+
+  function copyStory() {
+    const txt = document.getElementById('finalStoryText');
+    if (!txt) { alert("Génère d'abord ton conte !"); return; }
+    navigator.clipboard.writeText(txt.innerText);
+    alert("Ton conte a été copié ! Tu peux le coller où tu veux.");
+  }
+
+  // INIT
+  selectStory(0);
+  renderQuiz('quiz1', q1Data);
+  renderQuiz('quiz2', q2Data);
+  renderQuiz('quiz3', q3Data);
+  initCC();
+</script>
+</body>
+</html>
